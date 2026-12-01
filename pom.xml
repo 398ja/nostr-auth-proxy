@@ -25,7 +25,7 @@
         <nostr-java.version>2.4.2</nostr-java.version>
         <bcprov-jdk18on.version>1.86</bcprov-jdk18on.version>
         <testcontainers.version>1.21.4</testcontainers.version>
-        <awaitility.version>4.3.0</awaitility.version>
+        <awaitility.version>4.4.0</awaitility.version>
         <!-- Override transitive dependency versions for CVE fixes -->
         <commons-lang3.version>3.18.0</commons-lang3.version>
     </properties>
